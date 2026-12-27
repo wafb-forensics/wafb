@@ -33,6 +33,9 @@ Thumbs.db
 npm-debug.log*
 pnpm-debug.log*
 
+# Local issue context (scripts/issues.sh)
+.context/
+
 # Environment
 .env
 .env.local
